@@ -1,6 +1,6 @@
 Welcome to the FT_TRANSCENDENCE wiki!
 
-Modules
+Modules\n
 [x] backend framework (2p)
 [x] database postgres (1p)
 [x] user management (only online status left) (2p)
